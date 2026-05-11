@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../LibraryApp.Business/LibraryApp.Business.csproj" Id="089d1073-c530-4fca-a09a-e07afb2df346" />
+  <Project Path="../LibraryApp.Data/LibraryApp.Data.csproj" Id="a265b7d1-1c32-4fdd-a30b-b5a7f198eb57" />
+  <Project Path="../LibraryApp.Entities/LibraryApp.Entities.csproj" Id="933dd086-803e-4155-865b-3e6137cea418" />
+  <Project Path="LibraryApp.UI.csproj" />
+</Solution>
